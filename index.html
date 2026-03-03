@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bird Flight Simulator</title>
+    <meta name="description"
+        content="3D bird flight simulator — fly a stork through the sky using keyboard controls." />
+    <link rel="stylesheet" href="style.css" />
+
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+      }
+    }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <!-- HUD Overlay -->
+    <div id="hud">
+        <div id="hud-toggle-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="16" x2="12" y2="12"></line>
+                <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>Controls</span>
+        </div>
+        <div id="hud-controls">
+            <h2>🕊️ Bird Flight Simulator</h2>
+            <div class="control-row"><kbd>W</kbd> Speed Up</div>
+            <div class="control-row"><kbd>S</kbd> Slow Down</div>
+            <div class="control-row"><kbd>↑</kbd> Climb (Pitch Up)</div>
+            <div class="control-row"><kbd>↓</kbd> Dive (Pitch Down)</div>
+            <div class="control-row"><kbd>←</kbd> Bank Left</div>
+            <div class="control-row"><kbd>→</kbd> Bank Right</div>
+            <div class="control-row"><kbd>M</kbd> Toggle Music</div>
+        </div>
+    </div>
+
+    <!-- Loading screen -->
+    <div id="loading">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p>Loading Bird Model...</p>
+        </div>
+    </div>
+
+    <script type="module" src="src/app/index.js"></script>
+</body>
+
+</html>
